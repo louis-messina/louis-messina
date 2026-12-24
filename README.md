@@ -1,4 +1,4 @@
-#Louis Messina
+Louis Messina
 
 Boston College Economics graduate (2025) focused on baseball operations: pitching analysis, bullpen construction and 40-man roster planning, built from public data (FanGraphs and Baseball Savant/Statcast). Former participant in the Miami Marlins Sports Pathway Program (2026).
 
